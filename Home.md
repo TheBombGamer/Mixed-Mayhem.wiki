@@ -2,7 +2,7 @@
 In this wiki you will find most of what you need to know as far as anything we have personally customised.
 
 ### TOC
-* 1 Custom Recipies
+* 1 Custom Recipes
 * 2 
 * 3
 * 4
